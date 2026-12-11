@@ -1,0 +1,1 @@
+NutriMedida v0.5 — prototipo no validado clínicamente. Subir todos los archivos a un alojamiento HTTPS. Ilustraciones orientativas; Hernández y Bassey conservan esquemas para evitar puntos anatómicos no verificados. No usar como protocolo clínico.
